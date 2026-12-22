@@ -17,14 +17,15 @@ var DATA_SPESIES = [
     iucnLabel: "Kritis (Critically Endangered)",
     hukum: "Dilindungi (UU No. 5/1990 & P.106/2018)",
     asal: "Sulawesi, Nusa Tenggara & Kep. Sunda Kecil",
-    harga: "Rp 4,5 jt – Rp 12 jt",
+    harga: "Rp 3.000.000 per ekor",
     platform: ["Facebook", "WhatsApp"],
-    platformUtama: "Facebook Group & WA",
+    platformUtama: "Medsos",
     wilayah: "Jakarta Timur, Bekasi, Tangerang",
     foto: "../Foto/burung-paruh-bengkok.jpg",
     fokusFoto: "center 12%",
-    modus: "Ditawarkan menggunakan kode samaran ('jambul kuning', 'JK rawatan') di grup tertutup Facebook. Negosiasi harga dan pengiriman video kondisi burung langsung dialihkan ke WhatsApp pribadi sebelum transaksi COD.",
-    catatan: "Populasi liar terus menyusut drastis akibat perburuan anakan dari sarang alam untuk memenuhi permintaan kolektor di wilayah urban Jabodetabek."
+    modus: "blablablabla",
+    catatan: "blablabla",
+    sumber: "https://www.tempo.co/hukum/dijual-ilegal-kakatua-jambul-kuning-seharga-rp-32-juta-nbsp--1453238"
   },
   {
     id: "eclectus-roratus",
@@ -35,14 +36,15 @@ var DATA_SPESIES = [
     iucnLabel: "Risiko Rendah (Namun Dilindungi Nasional)",
     hukum: "Dilindungi (UU No. 5/1990 & P.106/2018)",
     asal: "Maluku, Halmahera & Papua",
-    harga: "Rp 3 jt – Rp 8,5 jt",
+    harga: "Rp 500.000 per ekor",
     platform: ["Facebook", "Instagram", "WhatsApp"],
-    platformUtama: "Instagram & Facebook",
+    platformUtama: "Facebook",
     wilayah: "Jakarta Selatan, Depok, Bogor",
     foto: "../Foto/nuri-bayan.jpg",
     fokusFoto: "center 16%",
-    modus: "Sering dipromosikan sebagai 'burung pintar jinak / lolohan' di reels Instagram dan akun jual-beli. Penjual kerap mengklaim burung berasal dari penangkaran tanpa menyertakan dokumen SATS-DN resmi.",
-    catatan: "Dimorfisme seksual yang mencolok (jantan hijau zamrud, betina merah-ungu) membuat pasangan Nuri Bayan kerap dijual paket dengan harga lebih tinggi."
+    modus: "blablablabla",
+    catatan: "blablabla",
+    sumber: "https://www.profauna.net/id/content/petugas-bksda-amankan-puluhan-burung-nuri-dari-pelapak-online-di-ternate"
   },
   {
     id: "probosciger-aterrimus",
@@ -53,14 +55,15 @@ var DATA_SPESIES = [
     iucnLabel: "Risiko Rendah (Apendiks I CITES)",
     hukum: "Dilindungi Ketat (Apendiks I CITES & UU 5/1990)",
     asal: "Papua & Kepulauan Aru",
-    harga: "Rp 18 jt – Rp 45 jt+",
+    harga: "Rp 2.000.000 - 99.000.000 per ekor",
     platform: ["WhatsApp", "Instagram"],
-    platformUtama: "Jaringan WA Tertutup",
+    platformUtama: "Medsos",
     wilayah: "Jakarta Barat, Jakarta Utara, Tangerang",
     foto: "../Foto/kakatua-raja.jpg",
     fokusFoto: "center 8%",
-    modus: "Jarang muncul di etalase publik. Penawaran dilakukan secara berjenjang lewat status WhatsApp atau DM Instagram kepada pembeli berkantong tebal dengan sistem pre-order dan pengiriman jalur kargo gelap.",
-    catatan: "Merupakan salah satu paruh bengkok terbesar dan termahal di pasar gelap Jabodetabek. Tingkat mortalitas selama penyelundupan dari Papua sangat tinggi."
+    modus: "blablablabla",
+    catatan: "blablabla",
+    sumber: "https://gardaanimalia.com/kakatua-raja-burung-kakatua-terbesar-di-dunia/"
   },
   {
     id: "cacatua-moluccensis",
@@ -71,32 +74,34 @@ var DATA_SPESIES = [
     iucnLabel: "Rentan (Vulnerable)",
     hukum: "Dilindungi (UU No. 5/1990 & P.106/2018)",
     asal: "Pulau Seram, Maluku",
-    harga: "Rp 6 jt – Rp 15 jt",
+    harga: "Rp500.000 - Rp800.000 per ekor",
     platform: ["Facebook", "WhatsApp"],
-    platformUtama: "Facebook & COD Malam",
+    platformUtama: "Medsos",
     wilayah: "Bekasi, Bogor, Jakarta Timur",
     foto: "../Foto/kakatua-maluku.jpg",
     fokusFoto: "center 8%",
-    modus: "Transaksi sering disepakati lewat grup hobi burung eksotis, dengan titik temu COD di area parkir atau pinggir jalan tol Jabodetabek pada malam hari untuk menghindari pantauan petugas.",
-    catatan: "Jambul merah muda salmon yang khas menjadikannya komoditas prestise. Banyak individu ditemukan dalam kondisi stres berat dan mencabuti bulunya sendiri."
+    modus: "blablablabla",
+    catatan: "blablabla",
+    sumber: "https://www.liputan6.com/regional/read/4329280/jadi-korban-perdagangan-puluhan-burung-kakatua-dipulangkan-ke-maluku"
   },
   {
     id: "lorius-garrulus",
     caseId: "KASUS-05",
-    nama: "Nuri Maluku (Kasturi Ternate)",
+    nama: "Nuri Bayan Maluku",
     latin: "Lorius garrulus",
     iucn: "VU",
     iucnLabel: "Rentan (Vulnerable)",
     hukum: "Dilindungi (UU No. 5/1990 & P.106/2018)",
     asal: "Maluku Utara (Halmahera, Ternate)",
-    harga: "Rp 1,8 jt – Rp 4,5 jt",
+    harga: "Rp150.000 per ekor",
     platform: ["Facebook", "WhatsApp"],
-    platformUtama: "Grup Facebook Harian",
+    platformUtama: "Medsos",
     wilayah: "Depok, Tangerang, Bekasi",
     foto: "../Foto/nuri-maluku.jpg",
     fokusFoto: "center 18%",
-    modus: "Dijual secara terbuka hampir setiap hari di grup lelang burung Facebook dengan istilah 'nuri merah gacor'. Pengiriman jarak dekat di Jabodetabek memanfaatkan kurir instan daring.",
-    catatan: "Tingginya volume penawaran daring menunjukkan pasokan dari pengepul masih mengalir rutin melalui pelabuhan tikus menuju Jawa."
+    modus: "blablablabla",
+    catatan: "blablabla",
+    sumber: "https://mongabay.co.id/2022/10/05/jejak-tentara-penyelundup-paruh-bengkok-di-maluku-utara/"
   },
   {
     id: "trichoglossus-haematodus",
@@ -107,14 +112,15 @@ var DATA_SPESIES = [
     iucnLabel: "Risiko Rendah (Dilindungi di Indonesia)",
     hukum: "Dilindungi (Permen LHK P.106/2018)",
     asal: "Papua, Maluku & Nusa Tenggara",
-    harga: "Rp 750 rb – Rp 2,2 jt",
+    harga: "Rp 2.000.000 per ekor",
     platform: ["Facebook", "Instagram", "WhatsApp"],
-    platformUtama: "Facebook & Instagram",
+    platformUtama: "Medsos",
     wilayah: "Jakarta, Depok, Bogor, Bekasi",
     foto: "../Foto/perkici-pelangi.jpg",
     fokusFoto: "center 25%",
-    modus: "Menjadi 'pintu masuk' bagi pembeli pemula karena harganya relatif terjangkau. Sering dijual berpasangan dalam kardus berlubang menggunakan layanan kirim instan.",
-    catatan: "Banyak pembeli tidak menyadari bahwa seluruh jenis paruh bengkok asli Indonesia termasuk satwa yang dilindungi undang-undang."
+    modus: "blablablabla",
+    catatan: "blablabla",
+    sumber: "https://mongabay.co.id/2025/02/03/perdagangan-paruh-bengkok-ilegal-masih-marak-di-jakarta/"
   }
 ];
 
@@ -249,7 +255,7 @@ function openSpeciesModal(speciesId) {
         '<p class="modal-latin">' + s.latin + '</p>' +
         '<div class="modal-stats">' +
           '<div class="modal-stat-box">' +
-            '<span class="lbl">Harga Pasar Gelap</span>' +
+            '<span class="lbl">Harga Pasar</span>' +
             '<span class="val" style="color:#fca5a5">' + s.harga + '</span>' +
           '</div>' +
           '<div class="modal-stat-box">' +
@@ -261,6 +267,10 @@ function openSpeciesModal(speciesId) {
         '<p class="modal-text">' + s.modus + '</p>' +
         '<h3 class="modal-section-title">Catatan Lapangan &amp; Dampak Ekologis</h3>' +
         '<p class="modal-text">' + s.catatan + '</p>' +
+        (s.sumber
+          ? '<h3 class="modal-section-title">Sumber</h3>' +
+            '<p class="modal-text"><a href="' + s.sumber + '" target="_blank" rel="noopener noreferrer" style="color:#fca5a5;text-decoration:underline;word-break:break-all">' + s.sumber + '</a></p>'
+          : '') +
       '</div>' +
     '</div>';
 
@@ -306,7 +316,7 @@ renderSpecies();
 // ====== BAB 1 BLUE SHOWCASE TABS (Ala WooRank) ======
 var BAB1_DATA = {
   etalase: {
-    code: "LOG-FB-IG // ETALASE",
+    code: "ETALASE",
     status: "TERDETEKSI AKTIF",
     title: "Simulasi Unggahan di Grup Tertutup",
     rows: [
@@ -319,7 +329,7 @@ var BAB1_DATA = {
     footRight: "Estimasi jangkauan: 1.200+ anggota grup"
   },
   sandi: {
-    code: "LOG-LEXICON // SANDI",
+    code: "SANDI",
     status: "KODE SAMARAN",
     title: "Kamus Istilah Pasar Gelap Daring",
     rows: [
@@ -382,22 +392,22 @@ renderBab1Tab("etalase");
 // ====== KUTIPAN NARASUMBER: TUMPUKAN KARTU & ANIMASI KOCOK ======
 var DATA_NARSUM = [
   {
-    kicker: "KESAKSIAN NARASUMBER // 01",
-    quote: "“[Kutipan narasumber pertama yang paling kuat ditaruh di sini.]”",
+    kicker: "NARASUMBER #01",
+    quote: "“[Bagian kutipan narasumber pertama.]”",
     cite: "— Nama Narasumber 1, Aktivis Konservasi Satwa Liar",
     foto: "../Foto/narsum-siluet.svg",
     alt: "Foto Narasumber 1"
   },
   {
-    kicker: "KESAKSIAN NARASUMBER // 02",
-    quote: "“[Kutipan narasumber kedua: misalnya pengakuan soal jalur pengiriman atau pola transaksi media sosial.]”",
+    kicker: "NARASUMBER #02",
+    quote: "“[Bagian kutipan narasumber kedua.]”",
     cite: "— Nama Narasumber 2, Peneliti / Pengamat Perdagangan Satwa",
     foto: "../Foto/narsum-siluet.svg",
     alt: "Foto Narasumber 2"
   },
   {
-    kicker: "KESAKSIAN NARASUMBER // 03",
-    quote: "“[Kutipan narasumber ketiga: misalnya tanggapan aparat atau petugas karantina/BKSDA.]”",
+    kicker: "NARASUMBER #03",
+    quote: "“[Bagian kutipan narasumber ketiga.]”",
     cite: "— Nama Narasumber 3, Pihak Berwenang / BKSDA",
     foto: "../Foto/narsum-siluet.svg",
     alt: "Foto Narasumber 3"
